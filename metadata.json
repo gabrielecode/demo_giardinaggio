@@ -1,0 +1,8 @@
+{
+  "name": "Verde & Pietra — Mendrisiotto Landscaping & Garden Care",
+  "description": "Garden maintenance, dry-stone masonry, and native Ticino landscaping for homeowners, condominiums, and small businesses in Mendrisiotto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
